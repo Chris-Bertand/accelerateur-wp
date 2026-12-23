@@ -1,0 +1,54 @@
+.awp-wrap{max-width:1160px;--ink:#1d2327;--soft:#5b6470;--line:#dcdfe4;--card:#fff;--good:#0a6b3d;--warn:#8a5300;--bad:#b3261e;--act:#1f4fd8}
+.awp-wrap *{box-sizing:border-box}
+#awp-app{color:var(--ink);font-size:14px;line-height:1.5}
+.awp-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin:12px 0 4px}
+.awp-top strong{font-size:22px;font-weight:600}
+.awp-tabs{display:flex;flex-wrap:wrap;gap:4px;border-bottom:1px solid var(--line);margin:12px 0 20px}
+.awp-tabs button{background:none;border:0;border-bottom:3px solid transparent;padding:10px 12px;font-size:14px;color:var(--soft);cursor:pointer}
+.awp-tabs button:hover{color:var(--ink)}
+.awp-tabs button[aria-selected=true]{color:var(--ink);border-color:var(--act);font-weight:600}
+.awp-card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:20px;margin:0 0 16px}
+.awp-card h2{margin:0 0 4px;font-size:17px;line-height:1.35}
+.awp-card h3{margin:20px 0 6px;font-size:14px}
+.awp-card>p{margin:0 0 12px;color:var(--soft);max-width:72ch}
+.awp-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.awp-row input[type=url]{flex:1 1 260px;min-width:0;max-width:520px;min-height:36px}
+.awp-btn{border:1px solid var(--act);background:#fff;color:var(--act);border-radius:6px;padding:7px 14px;font-size:13px;line-height:1.4;cursor:pointer;text-decoration:none;display:inline-block}
+.awp-btn:hover{background:#eef2fd;color:var(--act)}
+.awp-btn.main{background:var(--act);color:#fff}
+.awp-btn.main:hover{background:#183fae}
+.awp-btn.danger{border-color:var(--bad);color:var(--bad)}
+.awp-btn[disabled]{opacity:.55;cursor:default}
+.awp-btn:focus-visible,.awp-tabs button:focus-visible{outline:2px solid var(--act);outline-offset:2px}
+.awp-score{display:flex;flex-wrap:wrap;gap:24px;align-items:center}
+.awp-score b{font-size:56px;line-height:1;font-weight:600;font-variant-numeric:tabular-nums}
+.awp-score b small{font-size:18px;color:var(--soft);font-weight:400}
+.awp-score div{flex:1 1 320px}
+.good{color:var(--good)}.warn{color:var(--warn)}.bad{color:var(--bad)}.info{color:var(--soft)}
+.awp-item{display:grid;grid-template-columns:92px 1fr auto;gap:4px 16px;padding:12px 0;border-top:1px solid var(--line);align-items:start}
+.awp-item:first-of-type{border-top:0}
+.awp-item .st{font-weight:600;font-size:13px}
+.awp-item p{margin:2px 0 0;color:var(--soft);max-width:75ch}
+.awp-scroll{overflow-x:auto}
+.awp-table{width:100%;border-collapse:collapse;font-size:13px}
+.awp-table th{text-align:left;font-weight:600;color:var(--soft);padding:8px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
+.awp-table td{padding:9px 10px;border-bottom:1px solid #eceef1;vertical-align:top}
+.awp-table .num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.awp-table .sub{display:block;color:var(--soft);font-size:12px;max-width:60ch}
+.awp-table .path{word-break:break-all}
+.awp-table img{width:44px;height:44px;object-fit:cover;border-radius:4px;display:block}
+.awp-set{display:grid;grid-template-columns:minmax(0,1fr) minmax(180px,320px);gap:4px 24px;padding:14px 0;border-top:1px solid var(--line)}
+.awp-set p{margin:2px 0 0;color:var(--soft);max-width:65ch}
+.awp-set label{font-weight:600}
+.awp-set textarea{width:100%;min-height:84px;font-family:Consolas,Monaco,monospace;font-size:12px}
+.awp-set input[type=text],.awp-set select{width:100%}
+.awp-tag{font-size:12px;font-weight:400;color:var(--warn);margin-left:6px}
+.awp-msg{border-radius:6px;padding:10px 14px;margin:0 0 12px;background:#eef2fd;border:1px solid #c9d6f8}
+.awp-msg.bad{background:#fcefee;border-color:#efc4c1;color:var(--bad)}
+.awp-msg.ok{background:#ecf7f0;border-color:#bfe2cd;color:var(--good)}
+.awp-bar{height:8px;background:#e8ebef;border-radius:4px;overflow:hidden;margin:10px 0;max-width:480px}
+.awp-bar i{display:block;height:100%;background:var(--act);transition:width .3s}
+.awp-save{position:sticky;bottom:0;background:#fff;border:1px solid var(--line);border-radius:8px;padding:12px 20px;display:flex;gap:12px;align-items:center}
+.awp-foot{color:var(--soft);font-size:13px;margin:8px 0 0}
+@media(max-width:700px){.awp-item{grid-template-columns:1fr}.awp-set{grid-template-columns:1fr}.awp-card{padding:16px}}
+@media(prefers-reduced-motion:reduce){.awp-bar i{transition:none}}
